@@ -134,7 +134,7 @@ export default function Footer() {
         </div>
 
         {/* Shiriti i fundit: vijë champagne e hollë, të dhënat majtas, "Kthehu lart" djathtas */}
-        <div className="mt-20 flex flex-col items-start gap-6 border-t border-accent-light/15 pb-[max(2rem,env(safe-area-inset-bottom))] pt-8 sm:flex-row sm:items-center sm:justify-between sm:gap-10 md:mt-28 lg:mt-32">
+        <div className="mt-20 flex flex-col items-start gap-6 border-t border-accent-light/15 pb-6 pt-8 sm:flex-row sm:items-center sm:justify-between sm:gap-10 md:mt-28 lg:mt-32">
           <p className="flex min-w-0 flex-col gap-2 text-xs leading-relaxed text-mist lg:flex-row lg:flex-wrap lg:items-center lg:gap-x-4">
             <span>
               © {new Date().getFullYear()} {company.legalName}. {t.footer.rights}
@@ -148,6 +148,19 @@ export default function Footer() {
             {t.footer.backToTop} <ArrowUp size={14} strokeWidth={1.75} />
           </MagneticButton>
         </div>
+
+        {/* Kredi e zhvilluesit — pa animacion scroll, që të mos mbetet e padukshme në fund të faqes */}
+        <p className="pb-[max(2rem,env(safe-area-inset-bottom))] text-[0.625rem] uppercase leading-relaxed tracking-[0.14em] text-mist/50">
+          {t.footer.credit}{' '}
+          <a
+            href="https://thelinktree.com/julianosinaj"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="relative inline-block text-mist/70 transition-colors duration-500 ease-silk after:absolute after:inset-x-0 after:-bottom-px after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-500 after:ease-silk hover:text-gold hover:after:scale-x-100 focus-visible:text-gold focus-visible:after:scale-x-100"
+          >
+            Juliano Sinaj
+          </a>
+        </p>
       </div>
     </footer>
   )

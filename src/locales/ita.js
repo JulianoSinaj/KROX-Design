@@ -336,6 +336,7 @@ export default {
     rights: 'Tutti i diritti riservati.',
     administrator: 'Amministratore',
     backToTop: 'Torna su',
+    credit: 'Designed & Built by',
   },
 
   careers: {

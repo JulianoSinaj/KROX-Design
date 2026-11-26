@@ -347,6 +347,7 @@ export default {
     rights: 'Të gjitha të drejtat e rezervuara.',
     administrator: 'Administrator',
     backToTop: 'Kthehu lart',
+    credit: 'Designed & Built by',
   },
 
   careers: {
