@@ -156,7 +156,7 @@ export default function Footer() {
             href="https://thelinktree.com/julianosinaj"
             target="_blank"
             rel="noopener noreferrer"
-            className="relative inline-block text-mist/70 transition-colors duration-500 ease-silk after:absolute after:inset-x-0 after:-bottom-px after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-500 after:ease-silk hover:text-gold hover:after:scale-x-100 focus-visible:text-gold focus-visible:after:scale-x-100"
+            className="relative inline-block pb-0.5 text-accent-light transition-colors duration-500 ease-silk before:absolute before:inset-x-0 before:bottom-0 before:h-px before:bg-accent-light/40 after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-500 after:ease-silk hover:text-gold hover:after:scale-x-100 focus-visible:text-gold focus-visible:after:scale-x-100"
           >
             Juliano Sinaj
           </a>
